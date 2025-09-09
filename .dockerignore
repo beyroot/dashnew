@@ -1,0 +1,13 @@
+.git
+node_modules
+.venv
+venv
+Dockerfile*
+docker-compose*
+.env*
+**/__pycache__/
+**/.DS_Store
+**/dist
+**/build
+**/.next
+
